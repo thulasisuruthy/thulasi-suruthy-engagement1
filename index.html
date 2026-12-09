@@ -1,13 +1,8 @@
-<!DOCTYPE html>
-<html lang="en">
+<!DOCTYPE html><html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Thulasi & Suruthy | Engagement</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
-
-<style>
+<title>Thulasi & Suruthy | Engagement</title><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet"><style>
 :root {
   --gold: #b58b45;
   --darkgold: #765324;
@@ -21,9 +16,7 @@
   padding: 0;
 }
 
-html {
-  scroll-behavior: smooth;
-}
+html { scroll-behavior: smooth; }
 
 body {
   background: var(--cream);
@@ -112,9 +105,7 @@ button, .button {
   margin: 20px 0;
 }
 
-#opening .script {
-  font-size: 27px;
-}
+#opening .script { font-size: 27px; }
 
 .door {
   position: absolute;
@@ -161,9 +152,7 @@ button, .button {
   transform: perspective(1000px) rotateY(105deg);
 }
 
-#opening.opened .door {
-  pointer-events: none;
-}
+#opening.opened .door { pointer-events: none; }
 
 #openingContent {
   opacity: 0;
@@ -172,9 +161,7 @@ button, .button {
   padding: 25px;
 }
 
-#opening.opened #openingContent {
-  opacity: 1;
-}
+#opening.opened #openingContent { opacity: 1; }
 
 #enterButton {
   z-index: 10;
@@ -190,9 +177,7 @@ button, .button {
   flex-direction: column;
 }
 
-#welcome h2 {
-  font-size: clamp(43px, 10vw, 70px);
-}
+#welcome h2 { font-size: clamp(43px, 10vw, 70px); }
 
 #welcome .names {
   font-size: clamp(55px, 13vw, 90px);
@@ -202,8 +187,7 @@ button, .button {
 /* INVITATION */
 
 #invitation {
-  background:
-    radial-gradient(ellipse at center, #fffef9, #f3e5c9);
+  background: radial-gradient(ellipse at center, #fffef9, #f3e5c9);
 }
 
 .card {
@@ -217,9 +201,7 @@ button, .button {
   box-shadow: 0 15px 45px #78562b20;
 }
 
-.card h2 {
-  font-size: 44px;
-}
+.card h2 { font-size: 44px; }
 
 .card .names {
   font-family: 'Great Vibes', cursive;
@@ -274,9 +256,7 @@ button, .button {
   flex-direction: column;
 }
 
-#celebration h2 {
-  font-size: clamp(45px, 10vw, 70px);
-}
+#celebration h2 { font-size: clamp(45px, 10vw, 70px); }
 
 .event-date {
   font-size: clamp(55px, 14vw, 90px);
@@ -298,9 +278,7 @@ button, .button {
   flex-direction: column;
 }
 
-#countdown h2 {
-  font-size: 50px;
-}
+#countdown h2 { font-size: 50px; }
 
 .timer {
   display: flex;
@@ -335,9 +313,7 @@ button, .button {
   background: #fffaf0;
 }
 
-#venue h2 {
-  font-size: 60px;
-}
+#venue h2 { font-size: 60px; }
 
 .venue-name {
   font-size: 40px;
@@ -360,12 +336,42 @@ button, .button {
   flex-direction: column;
 }
 
-#rsvp h2 {
-  font-size: clamp(48px, 11vw, 75px);
+#rsvp h2 { font-size: clamp(48px, 11vw, 75px); }
+
+#rsvp .script { font-size: 48px; }
+
+#rsvp form {
+  max-width: 370px;
+  margin: 30px auto;
+  padding: 22px;
+  text-align: left;
+  background: #ffffff12;
+  border: 1px solid #c6a66d;
+  border-radius: 12px;
 }
 
-#rsvp .script {
-  font-size: 48px;
+#rsvp label {
+  font-size: 13px;
+  color: #f5dfb0;
+  display: block;
+}
+
+#rsvp input,
+#rsvp select {
+  width: 100%;
+  padding: 13px;
+  margin-top: 8px;
+  border: 1px solid #c6a66d;
+  border-radius: 6px;
+  background: #fffaf0;
+  color: #49321f;
+  font-family: 'Poppins', sans-serif;
+  font-size: 13px;
+}
+
+#rsvp button {
+  width: 100%;
+  margin-top: 25px;
 }
 
 footer {
@@ -388,41 +394,17 @@ footer {
 }
 
 @media (max-width: 480px) {
-  section {
-    padding: 75px 18px;
-  }
-
-  .card {
-    padding: 35px 18px;
-  }
-
-  .timer {
-    gap: 7px;
-  }
-
-  .timer div {
-    min-width: 65px;
-  }
+  section { padding: 75px 18px; }
+  .card { padding: 35px 18px; }
+  .timer { gap: 7px; }
+  .timer div { min-width: 65px; }
 }
-</style>
-</head>
-
-<body>
-
-<audio id="music" loop preload="auto">
+</style></head><body><audio id="music" loop preload="auto">
   <source src="music.mp3" type="audio/mpeg">
-</audio>
+</audio><button class="music-control" id="musicButton">♫ Play Music</button>
 
-<button class="music-control" id="musicButton">♫ Play Music</button>
-
-<!-- SECTION 1: OPENING -->
-
-<section id="opening">
-
-  <div class="door left"></div>
-  <div class="door right"></div>
-
-  <div id="openingContent">
+<!-- OPENING --><section id="opening">  <div class="door left"></div>
+  <div class="door right"></div>  <div id="openingContent">
     <p class="eyebrow">A beautiful beginning</p>
     <h1>Thulasi & Suruthy</h1>
     <p class="script">Together with our families</p>
@@ -430,60 +412,42 @@ footer {
     <a href="#welcome" class="button" style="margin-top:30px">
       Discover Our Invitation ↓
     </a>
-  </div>
+  </div><button id="enterButton">Open Our Invitation ✨</button>
 
-  <button id="enterButton">Open Our Invitation ✨</button>
-
-</section>
-
-<!-- SECTION 2: WELCOME -->
-
-<section id="welcome">
+</section><!-- WELCOME --><section id="welcome">
   <div class="reveal">
     <p class="eyebrow">With love and blessings</p>
     <div class="gold-line"></div>
     <h2 class="script">A new chapter begins</h2>
-    <div class="names">Thulasi</div>
+    <div class="names script">Thulasi</div>
     <h2>&</h2>
-    <div class="names">Suruthy</div>
+    <div class="names script">Suruthy</div>
     <div class="gold-line"></div>
     <p>Two hearts. One beautiful journey.</p>
   </div>
-</section>
-
-<!-- SECTION 3: INVITATION -->
-
-<section id="invitation">
+</section><!-- INVITATION --><section id="invitation">
   <div class="card reveal">
     <p class="eyebrow">You are cordially invited</p>
     <div class="gold-line"></div>
-
     <h2>Our Engagement</h2>
-
     <div class="names">Thulasi & Suruthy</div>
-
     <p>With the blessings of our families,</p>
     <p>we joyfully invite you to share</p>
-    <p>our special occasion.</p>
-
-    <div class="scratch-wrap">
-      <div class="scratch-message">
-        <p class="eyebrow">Save the date</p>
-        <h3>17 January 2027</h3>
-        <p>Sunday · 6:00 PM onwards</p>
-      </div>
-      <canvas id="scratchCanvas"></canvas>
-    </div>
-
-    <p style="font-size:11px;color:#9a7843">
-      Gently scratch the golden surface to reveal the date.
-    </p>
+    <p>our special occasion.</p><div class="scratch-wrap">
+  <div class="scratch-message">
+    <p class="eyebrow">Save the date</p>
+    <h3>17 January 2027</h3>
+    <p>Sunday · 6:00 PM onwards</p>
   </div>
-</section>
+  <canvas id="scratchCanvas"></canvas>
+</div>
 
-<!-- SECTION 4: DATE -->
+<p style="font-size:11px;color:#9a7843">
+  Gently scratch the golden surface to reveal the date.
+</p>
 
-<section id="celebration">
+  </div>
+</section><!-- DATE --><section id="celebration">
   <div class="reveal">
     <p class="eyebrow">The day we celebrate</p>
     <div class="gold-line"></div>
@@ -493,11 +457,7 @@ footer {
     <div class="gold-line"></div>
     <p class="event-time">SUNDAY · 6:00 PM ONWARDS</p>
   </div>
-</section>
-
-<!-- SECTION 5: COUNTDOWN -->
-
-<section id="countdown">
+</section><!-- COUNTDOWN --><section id="countdown">
   <div class="reveal">
     <p class="eyebrow" style="color:#e5c47c">The celebration is approaching</p>
     <h2 class="script">Counting the moments</h2>
@@ -508,11 +468,7 @@ footer {
       <div><strong id="seconds">00</strong><span>SECONDS</span></div>
     </div>
   </div>
-</section>
-
-<!-- SECTION 6: VENUE -->
-
-<section id="venue">
+</section><!-- VENUE --><section id="venue">
   <div class="reveal">
     <p class="eyebrow">Join us at</p>
     <div class="venue-icon">✧</div>
@@ -520,40 +476,76 @@ footer {
     <div class="gold-line"></div>
     <div class="venue-name">Villa Crystals</div>
     <p>We look forward to celebrating with you.</p>
-
     <a class="button"
        href="https://www.google.com/maps/search/?api=1&query=Villa+Crystals+Sri+Lanka"
        target="_blank" rel="noopener">
        View Location ↗
     </a>
   </div>
-</section>
+</section><!-- RSVP --><section id="rsvp">
+  <div class="reveal"><p class="eyebrow" style="color:#e5c47c">
+  Your presence means everything
+</p>
 
-<!-- SECTION 7: RSVP -->
+<div class="gold-line"></div>
 
-<section id="rsvp">
-  <div class="reveal">
-    <p class="eyebrow" style="color:#e5c47c">Your presence means everything</p>
-    <div class="gold-line"></div>
-    <h2>We await your presence</h2>
-    <p class="script">With love, Thulasi & Suruthy</p>
-    <p style="margin:25px 0">Kindly confirm your presence.</p>
+<h2>We await your presence</h2>
+<p class="script">Thulasi & Suruthy</p>
 
-    <a class="button"
-       href="https://wa.me/94778632709?text=Congratulations%20Thulasi%20%26%20Suruthy!%20I%20will%20be%20happy%20to%20join%20your%20engagement."
-       target="_blank" rel="noopener">
-       Confirm via WhatsApp
-    </a>
+<form id="rsvpForm">
+
+  <label for="guestName">Your Name</label>
+  <input id="guestName" type="text"
+    placeholder="Enter your name" required>
+
+  <br><br>
+
+  <label for="attendance">Will you be joining us?</label>
+
+  <select id="attendance" required>
+    <option value="">Please select</option>
+    <option value="Joyfully accepts">Joyfully Accepts</option>
+    <option value="Regretfully declines">Regretfully Declines</option>
+  </select>
+
+  <br><br>
+
+  <div id="guestCountBox" style="display:none">
+    <label for="guestCount">
+      Number of Guests (including yourself)
+    </label>
+
+    <select id="guestCount">
+      <option value="1">1 Guest</option>
+      <option value="2">2 Guests</option>
+      <option value="3">3 Guests</option>
+      <option value="4">4 Guests</option>
+      <option value="5">5 Guests</option>
+      <option value="6">6 Guests</option>
+      <option value="7">7 Guests</option>
+      <option value="8">8 Guests</option>
+      <option value="9">9 Guests</option>
+      <option value="10">10 Guests</option>
+    </select>
   </div>
-</section>
 
-<footer>
+  <button type="submit">
+    Submit RSVP via WhatsApp
+  </button>
+
+</form>
+
+<p style="font-size:12px">
+  Thank you for sharing our special day with us.
+</p>
+
+  </div>
+</section><footer>
   MADE WITH LOVE · THULASI & SURUTHY · 2027
-</footer>
+</footer><script>
 
-<script>
+// OPENING DOORS
 
-// Opening doors
 document.getElementById("enterButton").addEventListener("click", function() {
   const opening = document.getElementById("opening");
 
@@ -567,7 +559,8 @@ document.getElementById("enterButton").addEventListener("click", function() {
   }, 2300);
 });
 
-// Background music
+// MUSIC
+
 const music = document.getElementById("music");
 const musicButton = document.getElementById("musicButton");
 
@@ -585,11 +578,16 @@ musicButton.addEventListener("click", async () => {
   }
 });
 
-music.addEventListener("ended", () => {
+music.addEventListener("pause", () => {
   musicButton.textContent = "♫ Play Music";
 });
 
-// Reveal sections on scroll
+music.addEventListener("play", () => {
+  musicButton.textContent = "♫ Pause Music";
+});
+
+// SCROLL ANIMATIONS
+
 const observer = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
@@ -602,12 +600,12 @@ document.querySelectorAll(".reveal").forEach(el => {
   observer.observe(el);
 });
 
-// Countdown
+// COUNTDOWN
+
 const eventDate = new Date("2027-01-17T18:00:00+05:30").getTime();
 
 function updateCountdown() {
-  const now = Date.now();
-  const difference = eventDate - now;
+  const difference = eventDate - Date.now();
 
   if (difference <= 0) {
     ["days", "hours", "minutes", "seconds"].forEach(id => {
@@ -616,23 +614,27 @@ function updateCountdown() {
     return;
   }
 
-  const days = Math.floor(difference / 86400000);
-  const hours = Math.floor((difference % 86400000) / 3600000);
-  const minutes = Math.floor((difference % 3600000) / 60000);
-  const seconds = Math.floor((difference % 60000) / 1000);
+  document.getElementById("days").textContent =
+    Math.floor(difference / 86400000);
 
-  document.getElementById("days").textContent = days;
-  document.getElementById("hours").textContent = hours;
-  document.getElementById("minutes").textContent = minutes;
-  document.getElementById("seconds").textContent = seconds;
+  document.getElementById("hours").textContent =
+    Math.floor((difference % 86400000) / 3600000);
+
+  document.getElementById("minutes").textContent =
+    Math.floor((difference % 3600000) / 60000);
+
+  document.getElementById("seconds").textContent =
+    Math.floor((difference % 60000) / 1000);
 }
 
 updateCountdown();
 setInterval(updateCountdown, 1000);
 
-// Scratch-to-reveal effect
+// SCRATCH CARD
+
 const canvas = document.getElementById("scratchCanvas");
 const ctx = canvas.getContext("2d");
+
 let scratching = false;
 let lastPoint = null;
 
@@ -657,7 +659,7 @@ function setupScratch() {
   ctx.fillStyle = "#765324";
   ctx.font = "bold 17px Georgia";
   ctx.textAlign = "center";
-  ctx.fillText("✧  SCRATCH HERE  ✧", rect.width / 2, rect.height / 2);
+  ctx.fillText("✧ SCRATCH HERE ✧", rect.width / 2, rect.height / 2);
 
   ctx.font = "12px Arial";
   ctx.fillText("Reveal our special day", rect.width / 2, rect.height / 2 + 24);
@@ -712,7 +714,43 @@ setupScratch();
 
 window.addEventListener("resize", setupScratch);
 
-</script>
+// RSVP
 
-</body>
+const attendance = document.getElementById("attendance");
+const guestCountBox = document.getElementById("guestCountBox");
+const guestCount = document.getElementById("guestCount");
+
+attendance.addEventListener("change", function() {
+  const accepting = this.value === "Joyfully accepts";
+
+  guestCountBox.style.display = accepting ? "block" : "none";
+  guestCount.required = accepting;
+});
+
+document.getElementById("rsvpForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const name = document.getElementById("guestName").value.trim();
+  const response = attendance.value;
+
+  if (!name || !response) return;
+
+  let message = "Engagement RSVP - Thulasi & Suruthy\n\n";
+  message += "Name: " + name + "\n";
+  message += "Attendance: " + response + "\n";
+
+  if (response === "Joyfully accepts") {
+    message += "Number of guests: " + guestCount.value + "\n";
+  }
+
+  message += "\nDate: 17 January 2027";
+  message += "\nVenue: Villa Crystals";
+
+  const whatsappURL =
+    "https://wa.me/94778632709?text=" + encodeURIComponent(message);
+
+  window.open(whatsappURL, "_blank");
+});
+
+</script></body>
 </html>
